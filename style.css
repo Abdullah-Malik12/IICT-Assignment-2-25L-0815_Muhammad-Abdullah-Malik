@@ -1,0 +1,166 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Merriweather&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #3a2a1d;
+    font-family: 'Merriweather', serif;
+    color: #e4dabc;
+}
+
+
+.background-overlay {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background-image: url('iyi.png');
+    background-size: cover;
+    background-position: center;
+    filter: blur(6px) brightness(70%);
+    z-index: -1;
+}
+
+
+#header {
+    width: 100%;
+    background-color: rgba(40, 18, 5, 0.95);
+    padding: 15px 0;
+    text-align: center;
+    border-bottom: 3px solid #d4a76a;
+    font-family: 'Cinzel', serif;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+#header h1 {
+    color: #f3e8d0;
+    text-shadow: 0 0 10px #8b5e2a;
+}
+
+
+.hero {
+    text-align: center;
+    padding: 120px 20px 60px 20px;
+    background: rgba(0,0,0,0.45);
+    border-bottom: 2px solid #b08958;
+}
+
+.hero h1 {
+    font-family: 'Cinzel', serif;
+    font-size: 2.3rem;
+    color: #f3e7d1;
+    text-shadow: 0 0 8px #8b5e2a;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+
+.features {
+    width: 90%;
+    margin: 40px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 12px;
+    background: rgba(50, 20, 5, 0.85);
+    border: 3px solid #9f7b4c;
+    text-align: center;
+    transition: 0.3s;
+    backdrop-filter: blur(2px);
+}
+
+.card:hover {
+    transform: scale(1.03);
+    background-color: rgba(20, 10, 0, 0.9);
+    border-color: #eac27b;
+    box-shadow: 0 8px 20px #000;
+}
+
+
+.signup-form {
+    max-width: 500px;
+    margin: 40px auto;
+    background: rgba(30, 12, 3, 0.8);
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #9f7b4c;
+}
+
+.signup-form h2 {
+    text-align: center;
+    font-family: 'Cinzel';
+    margin-bottom: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    background: rgba(255,255,255,0.08);
+    border: 1px solid #d8b98a;
+    color: #eed9c4;
+    border-radius: 6px;
+}
+
+fieldset {
+    border: 1px solid #caa574;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+.start-btn {
+    background: #a37444;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    font-size: 1.1rem;
+    font-family: 'Cinzel';
+    transition: 0.3s;
+}
+
+.start-btn:hover {
+    background: #c89b54;
+    transform: scale(1.05);
+}
+
+
+.bottom-icons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+}
+
+.icon {
+    width: 55px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icon:hover {
+    transform: scale(1.15);
+}
+
+
+@media (max-width: 750px) {
+    .features { flex-direction: column; }
+    .card { width: 100%; }
+    .signup-form { width: 90%; }
+    .hero h1 { font-size: 1.8rem; }
+}
